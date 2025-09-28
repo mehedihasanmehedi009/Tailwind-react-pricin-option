@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "plan": "Basic",
+    "Price": "$20/month",
+    "description": "Perfect for beginners who want access to essential gym equipment.",
+    "features": [
+      "Access to gym equipment",
+      "Free locker use",
+      "1 fitness assessment per month",
+      "Open gym hours only"
+    ]
+  },
+  {
+    "id": 2,
+    "plan": "Standard",
+    "Price": "$40/month",
+    "description": "Great for regular members who want extra benefits and classes.",
+    "features": [
+      "All Basic plan features",
+      "Access to group fitness classes",
+      "2 guest passes per month",
+      "Extended gym hours",
+      "Discount on supplements"
+    ]
+  },
+  {
+    "id": 3,
+    "plan": "Premium",
+    "Price": "$60/month",
+    "description": "Best for serious fitness enthusiasts who want full access and premium perks.",
+    "features": [
+      "All Standard plan features",
+      "Unlimited guest passes",
+      "Personal trainer (2 sessions per month)",
+      "Sauna & steam room access",
+      "Priority class booking",
+      "Free fitness merchandise"
+    ]
+  }
+]
