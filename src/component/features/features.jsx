@@ -1,4 +1,4 @@
-import { CircleCheckBig } from "lucide-react";
+import { CircleCheckBig, RssIcon } from "lucide-react";
 import React from "react";
 const Features = ({ feature }) => {
   console.log(feature);
