@@ -8,12 +8,16 @@
       "Access to gym equipment",
       "Free locker use",
       "1 fitness assessment per month",
-      "Open gym hours only"
+      "Open gym hours only",
+      "Sauna & steam room access",
+      "Priority class booking",
+      "Free fitness merchandise"
     ]
   },
   {
     "id": 2,
     "plan": "Standard",
+    "Populr":"true",
     "Price": "$40/month",
     "description": "Great for regular members who want extra benefits and classes.",
     "features": [
@@ -21,7 +25,10 @@
       "Access to group fitness classes",
       "2 guest passes per month",
       "Extended gym hours",
-      "Discount on supplements"
+      "Discount on supplements",
+      "Sauna & steam room access",
+      "Priority class booking"
+       
     ]
   },
   {
